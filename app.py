@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 @app.route("/")
 def home():
-    return "Hello, Flask! My first application."
+    return "Hello, Flask! My first applications."
 
 if __name__ == "__main__":
     app.run(
